@@ -285,6 +285,10 @@ button, input, select, textarea { font-family:inherit; }
             flex-wrap: wrap;
         }
 
+        /* Een lange naam zonder spaties breekt af in plaats van het bord breder te maken dan het scherm. */
+
+        .sprint-bar > .sprint-info { min-width:0; max-width:100%; } .sprint-info-text, .sprint-name-row { min-width:0; } .sprint-name { overflow-wrap:anywhere; }
+
         .sprint-info {
             display: flex;
             align-items: center;
